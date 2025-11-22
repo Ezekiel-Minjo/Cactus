@@ -1,0 +1,53 @@
+# Django
+*.log
+*.pot
+*.pyc
+__pycache__/
+db.sqlite3
+media/
+
+# Environment variables
+.env
+.env.*
+
+# Virtual environment
+venv/
+ENV/
+env/
+
+# VS Code settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python
+*.py[cod]
+*$py.class
+
+# Pip installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Pytest
+.cache/
+
+# MyPy
+.mypy_cache/
+
+# PyCharm
+.idea/
+
+# Static and build files
+staticfiles/
+build/
+dist/
+
+# Node (if you're using Tailwind, npm, or frontend tools)
+node_modules/
+
+# Coverage reports
+htmlcov/
+.coverage
+coverage.xml
